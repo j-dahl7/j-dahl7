@@ -1,5 +1,5 @@
 <a href="https://nineliveszerotrust.com/">
-  <img src="assets/profile-header.png" width="100%" alt="Nine Lives, Zero Trust — Curiosity Verified. Jerrad Dahlager, Cloud Security." />
+  <img src="assets/profile-header.png" width="100%" alt="Jerrad Dahlager, Cloud Security. Nine Lives, Zero Trust. A striped tabby sits inside a gold shield." />
 </a>
 
 <p align="center">
