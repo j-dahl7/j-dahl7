@@ -57,6 +57,11 @@ I build and document practical cloud security: stronger identities, useful detec
 <sub>The latest from Nine Lives, Zero Trust · Refreshed daily</sub>
 
 <!-- BLOG-POST-LIST:START -->
+**[Inside the Agent 365 Tools Registry](https://nineliveszerotrust.com/blog/agent-365-tools-registry/)**<br>
+<sub>Dec 5, 2026</sub>
+
+A first look at the Agent 365 Tools Registry in Microsoft 365. Find the server behind a plugin, see what depends on it, and check what a block…
+
 **[New Pods, Same Finding: Testing Defender’s Kubernetes Controller Scope](https://nineliveszerotrust.com/blog/kubernetes-controller-security-defender-kspm/)**<br>
 <sub>Oct 7, 2026</sub>
 
@@ -76,11 +81,6 @@ Prepare Entra ID for passkeys by default, SSPR registered-method enforcement, th
 <sub>Jul 13, 2026</sub>
 
 Build five GigaWiper detections in Bicep, test the Sentinel Repositories custom-detection preview, and safely validate three portal-native Defender…
-
-**[From Authorization to Action: Operationalizing CISA&#39;s Microsoft Cloud Logs Playbook in Sentinel](https://nineliveszerotrust.com/blog/cisa-microsoft-cloud-logs-sentinel/)**<br>
-<sub>May 10, 2026</sub>
-
-Map CISA&#39;s Microsoft cloud logging guidance to Entra, Purview, Microsoft 365, Azure Activity, Defender, and Sentinel detection coverage.
 <!-- BLOG-POST-LIST:END -->
 
 **[More field notes →](https://nineliveszerotrust.com/blog/)** &nbsp; · &nbsp; [Subscribe via RSS](https://nineliveszerotrust.com/index.xml)
