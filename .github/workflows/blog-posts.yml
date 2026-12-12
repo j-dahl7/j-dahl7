@@ -29,11 +29,13 @@ jobs:
           template: "$newline**[$title]($url)**<br>$newline<sub>$date</sub>$newline$newline$description$newline"
           date_format: "UTC:mmm d, yyyy"
           item_exec: |
-            post.description = post.description.replace(/\s+/g, ' ').trim();
+            post.description = (post.description || '').replace(/\s+/g, ' ').trim() || 'Read the article.';
             if (post.description.length > 150) {
               post.description = post.description.slice(0, 150).replace(/\s+\S*$/, '').replace(/[.,;:!?]+$/, '') + '…';
             }
           skip_commit: "true"
+      - name: Validate the proposed feed and unchanged profile sections
+        run: python3 -B .github/check_profile.py README.md
       - name: Record the proposed profile digest
         run: sha256sum README.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
@@ -64,6 +66,7 @@ jobs:
           set -euo pipefail
           [[ "$APPROVED" =~ ^[0-9a-f]{64}$ ]]
           [[ -f proposed/README.md && ! -L proposed/README.md ]]
+          python3 -B .github/check_profile.py proposed/README.md "$APPROVED"
           cp -- proposed/README.md README.md
           printf '%s  README.md\n' "$APPROVED" | sha256sum --check
           git add -- README.md

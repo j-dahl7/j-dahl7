@@ -32,6 +32,9 @@ jobs:
 
   publish:
     needs: generate
+    concurrency:
+      group: profile-contribution-art
+      cancel-in-progress: false
     if: github.ref == 'refs/heads/main' && github.run_attempt == 1
     permissions:
       contents: write
