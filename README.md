@@ -2,6 +2,8 @@
   <img src="assets/profile-header.png" width="100%" alt="Jerrad Dahlager, Cloud Security. Nine Lives, Zero Trust. A striped tabby sits inside a gold shield." />
 </a>
 
+<p align="center"><strong>Curiosity Verified.</strong></p>
+
 <p align="center">
   <a href="https://nineliveszerotrust.com/blog/"><strong>READ THE BLOG</strong></a>
   &nbsp; / &nbsp;
