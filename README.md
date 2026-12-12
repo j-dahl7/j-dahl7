@@ -54,7 +54,7 @@ I build and document practical cloud security: stronger identities, useful detec
 
 ## Latest Blog Posts
 
-<sub>The latest from Nine Lives, Zero Trust · Refreshed daily</sub>
+<sub>The latest from Nine Lives, Zero Trust · Checked daily, updated after review</sub>
 
 <!-- BLOG-POST-LIST:START -->
 **[Inside the Agent 365 Tools Registry](https://nineliveszerotrust.com/blog/agent-365-tools-registry/)**<br>
