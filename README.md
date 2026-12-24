@@ -59,6 +59,11 @@ I build and document practical cloud security: stronger identities, useful detec
 <sub>The latest from Nine Lives, Zero Trust · Checked daily, updated after review</sub>
 
 <!-- BLOG-POST-LIST:START -->
+**[Beyond the Prompt: Securing Microsoft’s AI Ecosystem in 2027](https://nineliveszerotrust.com/blog/microsoft-ai-security-2027/)**<br>
+<sub>Dec 13, 2026</sub>
+
+A five-minute cloud theft, two policy deadlines and a repeatable Copilot Chat experiment show where to test your Microsoft AI defenses before the…
+
 **[Inside the Agent 365 Tools Registry](https://nineliveszerotrust.com/blog/agent-365-tools-registry/)**<br>
 <sub>Dec 5, 2026</sub>
 
@@ -69,20 +74,15 @@ A first look at the Agent 365 Tools Registry in Microsoft 365. Find the server b
 
 A live AKS test: Defender’s registry finding kept its identity across a template rollout, while the read-only-root-filesystem finding disappeared…
 
-**[Microsoft Security Fall 2026: Five Changes to Prepare For](https://nineliveszerotrust.com/blog/microsoft-security-readiness-fall-2026/)**<br>
+**[Microsoft Security Fall 2026: Five Changes to Verify Now](https://nineliveszerotrust.com/blog/microsoft-security-readiness-fall-2026/)**<br>
 <sub>Sep 12, 2026</sub>
 
-Prepare for Entra response-role changes, Sentinel AI playbooks, legacy risk-policy retirement, free CSPM opt-in, and memberOf retirement this fall.
+Check Entra response roles, Sentinel AI playbooks, Conditional Access risk policies, CSPM coverage and MemberOf Next after the fall 2026 changes.
 
 **[Entra SSPR and Passkey Readiness for Microsoft-Provided SMS/Voice Delivery Retirement](https://nineliveszerotrust.com/blog/entra-sspr-september-2026-readiness/)**<br>
 <sub>Aug 11, 2026</sub>
 
 Prepare Entra ID for passkeys by default, SSPR registered-method enforcement, the 2027 SMS/voice delivery retirement, and security-question…
-
-**[GigaWiper Detection as Code: Testing Custom Detections in Sentinel Repositories](https://nineliveszerotrust.com/blog/gigawiper-detections-as-code/)**<br>
-<sub>Jul 13, 2026</sub>
-
-Build five GigaWiper detections in Bicep, test the Sentinel Repositories custom-detection preview, and safely validate three portal-native Defender…
 <!-- BLOG-POST-LIST:END -->
 
 **[More field notes →](https://nineliveszerotrust.com/blog/)** &nbsp; · &nbsp; [Subscribe via RSS](https://nineliveszerotrust.com/index.xml)
